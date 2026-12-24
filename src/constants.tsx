@@ -146,17 +146,6 @@ export const conferenceProceedings = [
     abstract:
       "Maintaining a balanced diet is vital for preventing diseases like diabetes and cancer, but busy lifestyles make tracking food intake difficult. Traditional dietary assessment methods, such as questionnaires, are often labor-intensive and inaccurate. The need for real-time, userfriendly nutrition tools has grown, especially after the COVID-19 pandemic. This paper introduces VietFood67, the biggest Vietnamese food dataset, featuring 33,003 images across 68 classes, including human face detection, built on VietFood57. A fine-tuned YOLOv10 model achieved a mAP50 score of 0.92, showing strong performance on the larger dataset. Additionally, the enhanced FoodDetector website now offers real-time nutritional information for detected dishes. A user study with 35 participants showed high satisfaction and increased nutritional awareness, highlighting the system’s potential to encourage healthier eating habits through efficient, online dietary tracking.",
   },
-  {
-    title:
-      "Navigating Nutrition: Online Grocery Solutions with Traffic Light Labels and AI Support in Vietnam",
-    authors: "Nguyen, V. H. N., Tran, B. T., Nguyen, S. H., & Vi, C. T.",
-    year: 2024,
-    datePublished: "2024/10/28",
-    venue: "International University Annual Scientific Conference",
-    url: "https://drive.google.com/file/d/1mbRsFIv5GcVdwPfHO66movCc8WN9yFca/view?usp=sharing",
-    abstract:
-      "Online grocery shopping offers convenience, yet many Vietnamese platforms lack effective nutritional labeling tools. Mandatory nutritional labels help consumers make healthier food choices in regions like the U.S. and EU by providing clear, accessible information. This study examines the impact of the traffic light labeling system on Vietnamese consumers’ shopping behavior and the role of an AI assistant in enhancing user experience. In Study One, 24 participants evaluated visualization methods, with the traffic light system proving the most effective. Study Two compared food choices on two website versions—one with and one without traffic light labels—among 22 participants. Study Three engaged 21 participants, focusing on personalized recommendations provided by the AI assistant to improve their shopping experience. Results showed that traffic light labels significantly reduced selected items’ total energy, fat, sugar, and salt content. Additionally, the AI assistant enhanced the user experience, with many participants recommending its integration into other grocery platforms. These findings highlight the potential of traffic light labeling and AI assistance to promote healthier food choices in Vietnam’s online grocery market.",
-  },
 ];
 
 export const bookChapters = [
